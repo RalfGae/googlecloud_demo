@@ -1,0 +1,6 @@
+employee_id,name,department,salary,hire_date
+E001,Alice Smith,Engineering,75000,2023-01-15
+E002,Bob Johnson,Marketing,65000,2023-03-01
+E003,Charlie Brown,Sales,70000,2023-02-15
+E004,David Wilson,Engineering,78000,2023-01-20
+E005,Eva Garcia,HR,62000,2023-04-01
